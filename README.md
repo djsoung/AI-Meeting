@@ -1,6 +1,6 @@
-<img src="./icon.jpg" width="96" alt="AI 會議">
+<img src="./icon.jpg" width="96" alt="AI會議">
 
-# AI 會議 for Mac
+# AI會議 for Mac
 
 邀請 GPT、Claude 和 Gemini 在同一間聊天室討論。你可以決定誰先發言、討論幾輪，再指定 GPT 或 Claude 整理結案報告。
 
@@ -20,7 +20,7 @@
 
 支援 macOS 14 以上的 Apple 晶片與 Intel Mac。App 已通過 Apple 公證。
 
-1. 開啟下載的 DMG，將 AI 會議拖到「應用程式」。更新前請先結束舊版。
+1. 開啟下載的 DMG，將「AI會議.app」拖到「應用程式」。更新前請先結束舊版。
 2. 在 Mac 上安裝並登入想用的工具，例如 Codex、Claude Code 或 Antigravity。
 3. 從 Dock 打開聊天室，選擇夥伴和輪數，輸入第一個問題。
 
